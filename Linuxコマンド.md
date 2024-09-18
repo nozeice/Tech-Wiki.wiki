@@ -4,6 +4,7 @@
 1. $ passwd
 
 $ sudo -s と $ sudo su はほぼ同じ
+
 $ su だとログインしていたユーザではなくrootユーザのパスワードを求められる
 
 参考
@@ -12,7 +13,9 @@ $ su だとログインしていたユーザではなくrootユーザのパス�
 
 # apt-getとapt
 ほぼ同じ
+
 aptのほうが新しい
+
 updateしてから使う（$ sudo apt update または $ sudo apt-get update)
 
 参考
