@@ -8,3 +8,12 @@
 
 参考
 * [WSL を使用して Windows に Linux をインストールする方法](https://learn.microsoft.com/ja-jp/windows/wsl/install)
+
+# Python環境構築
+1. $ sudo apt update
+1. $ sudo apt install python3
+
+# WSLでVSCodeを使う
+1. WSLではなくWindowsにVSCodeをインストール
+1. ExtentionsでRemote Developmentをインストール
+1. WSL上のファイルを作りたいフォルダで $ code . を実行
