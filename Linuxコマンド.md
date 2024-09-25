@@ -16,7 +16,7 @@ $ su だとログインしていたユーザではなくrootユーザのパス�
 
 aptのほうが新しい
 
-updateしてから使う（$ sudo apt update または $ sudo apt-get update)
+$ sudo apt update をしてから $ sudo apt install xxx
 
 参考
 * [重要なのに忘れがちなapt関係のコマンドのメモ](https://qiita.com/karaage0703/items/f01db1cf49b151022b7c)
