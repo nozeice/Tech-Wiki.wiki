@@ -14,7 +14,7 @@ $ su だとログインしていたユーザではなくrootユーザのパス�
 # apt-getとapt
 ほぼ同じ
 
-aptのほうが新しい
+aptのほうが新しいので基本aptでいい
 
 $ sudo apt update をしてから $ sudo apt install xxx
 
