@@ -1,4 +1,4 @@
-# MS開発・運用実践ガイド環境構築
+# 環境構築
 ## Go
 1. $ sudo apt update
 1. $ sudo apt install golang-go
