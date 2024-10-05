@@ -1,6 +1,7 @@
 # PATHとは
 
 # PATHを通す
+## bash
 1. $ vi ~/.bash_profile で.bash_profileを開くまたは新規作成
     * ~/はホームディレクトリ
     * .で始まるファイルは隠しファイル(ls -aで表示できる)
