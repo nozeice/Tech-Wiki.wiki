@@ -24,4 +24,4 @@
 1. `nvm install --lts`
 
 参考
-- [WSL 2 上で Node.jis を設定する | Microsoft Learn](https://learn.microsoft.com/ja-jp/windows/dev-environment/javascript/nodejs-on-wsl)
+  - [WSL 2 上で Node.jis を設定する | Microsoft Learn](https://learn.microsoft.com/ja-jp/windows/dev-environment/javascript/nodejs-on-wsl)
