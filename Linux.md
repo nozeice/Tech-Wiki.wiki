@@ -5,7 +5,7 @@
 
 `sudo -s`と`sudo su`はほぼ同じ
 
-`su`だとログインしていたユーザではなくrootユーザのパスワードを求められる
+suだとログインしていたユーザではなくrootユーザのパスワードを求められる
 
 参考
 * [sudo su とかしてる人はだいたいおっさん](https://zenn.dev/tmtms/articles/202105-sudo-su)
