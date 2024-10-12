@@ -16,7 +16,7 @@ suだとログインしていたユーザではなくrootユーザのパスワ�
 
 aptのほうが新しいので基本aptでいい
 
-$ sudo apt update をしてから $ sudo apt install xxx
+`sudo apt update`をしてから`sudo apt install xxx`
 
 参考
 * [重要なのに忘れがちなapt関係のコマンドのメモ](https://qiita.com/karaage0703/items/f01db1cf49b151022b7c)
