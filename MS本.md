@@ -15,10 +15,10 @@
 ## Node.js
 1. `sudo apt install curl`
 1. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash`
-    - curlでシェルスクリプトを取得し、それをパイプでbashに標準出力して実行している
+    - `curl`でシェルスクリプトを取得し、それをパイプで`bash`に標準出力して実行している
       - `-o <ファイル名>`は取得した内容をファイルに保存する
       - `-o -` `-o-`は取得した内容を標準出力する
-      - curlで「インストール用のシェルスクリプト」を文字列として出力するシェルスクリプトを実行している
+      - `curl`で「インストール用のシェルスクリプト」を文字列として出力するシェルスクリプトを実行している
       - パイプは前のコマンドの標準出力を次のコマンドに標準入力として渡す操作
 1. `~/.bashrc`に追加されたnvmのパスを`~/.bash_profile`にコピー
 1. `nvm install --lts`
