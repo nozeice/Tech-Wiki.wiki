@@ -5,7 +5,7 @@
 1. ユーザ名とパスワードを入力してデフォルトユーザを作成
 
 参考
-* [WSL を使用して Windows に Linux をインストールする方法](https://learn.microsoft.com/ja-jp/windows/wsl/install)
+- [WSL を使用して Windows に Linux をインストールする方法](https://learn.microsoft.com/ja-jp/windows/wsl/install)
 
 # WSLでVSCodeを使う
 1. WSLではなくWindowsにVSCodeをインストール
