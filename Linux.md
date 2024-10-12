@@ -14,7 +14,7 @@ suだとログインしていたユーザではなくrootユーザのパスワ�
 # apt-getとapt
 ほぼ同じ
 
-aptのほうが新しいので基本aptでいい
+`apt`のほうが新しいので基本`apt`でいい
 
 `sudo apt update`をしてから`sudo apt install xxx`
 
