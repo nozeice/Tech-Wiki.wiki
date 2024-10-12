@@ -11,3 +11,17 @@
 1. $ go install google.golang.org/grpc/cmd/protoc-gen-go-grpc@v1.2
 1. ~/.bash_profileに以下を追加
     * export PATH="$PATH:$(go env GOPATH)/bin"
+
+## Node.js
+1. sudo apt install curl
+1. curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/master/install.sh | bash
+  - curlでシェルスクリプトを取得し、それをパイプでbashに標準出力して実行している
+    - 「-o <ファイル名>」オプションは、取得した内容をファイルに保存する
+    - 「-o -」「-o-」は取得した内容を標準出力する
+    - curlで「インストール用のシェルスクリプト」を文字列として出力するシェルスクリプトを実行している
+    - パイプは前のコマンドの標準出力を次のコマンドに標準入力として渡す操作
+1. ~/.bashrcに追加されたnvmのパスを~/.bash_profileにコピー
+1. nvm install --lts
+
+参考
+- [WSL 2 上で Node.jis を設定する | Microsoft Learn](https://learn.microsoft.com/ja-jp/windows/dev-environment/javascript/nodejs-on-wsl)
