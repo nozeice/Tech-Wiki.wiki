@@ -30,29 +30,31 @@
     #!/usr/bin/bash
     ls | grep hoge
 
-`    # space
+`    # space`
 
-    #!/usr/bin/bash
+`    #!/usr/bin/bash`
 
-    ls | grep hoge`
+`    ls | grep hoge`
 
-code記法
+# code記法
+
+`code記法`
 
 `` `code記法` ``
 
-*イタリック*
+# *イタリック*
 
 `*イタリック*`
 
-**bold**
+# **bold**
 
 `**bold**`
 
-***イタリック+bold***
+# ***イタリック+bold***
 
 `***イタリック+bold***`
 
-水平線
+# 水平線
 
 `***`
 
@@ -74,13 +76,13 @@ code記法
 
 ______________
 
-[リンク](https://www.google.com/)
+# [リンク](https://www.google.com/)
 
 `[リンク](https://www.google.com/)`
 
-[定義参照リンク]:https://www.google.com/
+# [定義参照リンク]
 
-[定義参照リンク]
+[定義参照リンク]:https://www.google.com/
 
 [定義参照リンクの表記を変更][定義参照リンク]
 
@@ -90,10 +92,12 @@ ______________
     
     [定義参照リンクの表記を変更][定義参照リンク]
 
+# 特殊文字のエスケープ
+
 `` `エスケープ` ``
 
 ``` `` `エスケープ` `` ```
 
-~~取り消し線~~
+# ~~取り消し線~~
 
 `~~取り消し線~~`
