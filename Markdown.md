@@ -29,8 +29,11 @@
     # space
     #!/usr/bin/bash
     ls | grep hoge
+
 `    # space
+
     #!/usr/bin/bash
+
     ls | grep hoge`
 
 code記法
