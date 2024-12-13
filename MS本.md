@@ -25,3 +25,6 @@
 
 参考
 - [WSL 2 上で Node.jis を設定する | Microsoft Learn](https://learn.microsoft.com/ja-jp/windows/dev-environment/javascript/nodejs-on-wsl)
+
+## Docker
+https://docs.docker.jp/desktop/windows/wsl.html
