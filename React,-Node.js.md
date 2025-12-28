@@ -18,6 +18,7 @@ cd <作ったプロジェクト名>
 npm run dev
 ```
 ブラウザで`http://localhost:3000/`を表示する。
+停止する際は`ctrl+c`
 
 # プロジェクトをReactチュートリアルに差し替える
 参考: [チュートリアル：三目並べ](https://ja.react.dev/learn/tutorial-tic-tac-toe#setup-for-the-tutorial)
