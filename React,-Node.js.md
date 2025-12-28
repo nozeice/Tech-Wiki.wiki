@@ -24,6 +24,6 @@ npm run dev
 1. `src/index.js`をコピーし、`app/page.tsx`に張り付ける
 1. `src/styles.css`をコピーし、`app/globals.css`に張り付ける
 
-# <div>と<>の違い
-- <div>: CSSでレイアウトを指定したい
-- <>: DOMの階層を増やす必要はなく、return制約を満たすためにまとめたい
+# `<div>`と`<>`の違い
+- `<div>`: CSSでレイアウトを指定したい
+- `<>`: DOMの階層を増やす必要はなく、return制約を満たすためにまとめたい
