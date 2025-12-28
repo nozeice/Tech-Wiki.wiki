@@ -19,7 +19,7 @@ npm run dev
 ```
 ブラウザで`http://localhost:3000/`を表示する。
 
-# デフォルトプロジェクトをReactチュートリアルに差し替える
+# プロジェクトをReactチュートリアルに差し替える
 参考: [チュートリアル：三目並べ](https://ja.react.dev/learn/tutorial-tic-tac-toe#setup-for-the-tutorial)
 1. `src/index.js`をコピーし、`app/page.tsx`に張り付ける
 1. `src/styles.css`をコピーし、`app/globals.css`に張り付ける
