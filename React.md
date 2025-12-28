@@ -11,3 +11,9 @@
 
 参考
 * [React アプリの作成](https://ja.react.dev/learn/creating-a-react-app#nextjs-app-router)
+
+# 開発モードでプロジェクトを起動
+```
+cd <作ったプロジェクト名>
+npm run dev
+```
