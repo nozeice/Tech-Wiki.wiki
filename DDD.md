@@ -24,6 +24,7 @@
 - API Gateway(APIクライアントのinterface)定義(gateway)
 
 ## Presentation (Interface Adapters)
+クライアント(ユーザ)との入出力をする層
 - リクエストを受け取る(Controller)
 - リクエストパラメータとApplication層で使用する型のマッピング(controller)
 - 入力バリデーション(controller)
