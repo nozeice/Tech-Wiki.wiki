@@ -43,3 +43,4 @@
 - [ざっくりDDD・クリーンアーキテクチャにおける各層の責務を理解したい①（ドメイン層・ユースケース層編）](https://qiita.com/kotobuki5991/items/22712c7d761c659a784f)
 - [DDDをざっくり理解してみる②　～ドメインサービスとリポジトリ編～](https://qiita.com/2san/items/b52c0828e1fec03ebed1)
 - [ざっくりDDD・クリーンアーキテクチャにおける各層の責務を理解したい②（インフラストラクチャ層・プレゼンテーション層編）](https://qiita.com/kotobuki5991/items/978995dc3e605e29aec2)
+- [レイヤードアーキテクチャ入門：Controller・Service・Repository の責務を整理する](https://qiita.com/t_maki/items/01dd000a12440e9aaf1f)
