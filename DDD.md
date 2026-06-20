@@ -21,11 +21,11 @@
 
 ## Application
 - 特定の業務ロジックのカプセル化(usecase)
-- API Gateway定義(APIクライアントのinterface)(gateway)
+- API Gateway(APIクライアントのinterface)定義(gateway)
 
 ## Presentation (Interface Adapters)
 - リクエストを受け取る(Controller)
-- リクエストパラメータとusecaseで使用する型のマッピング(controller)
+- リクエストパラメータとApplication層で使用する型のマッピング(controller)
 - 入力バリデーション(controller)
 - リクエストのルーティング(router)
 - レスポンス生成・返却(Controller)
