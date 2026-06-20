@@ -25,7 +25,7 @@
 
 ## Presentation (Interface Adapters)
 - リクエストのルーティング(router)
-- HTTPリクエストの解析・パラメータ取得・UseCase呼び出し・HTTPレスポンス生成(Controller)
+- HTTPリクエストの解析・パラメータ取得・UseCase呼び出し・HTTPレスポンス生成(controller)
 
 ## Infrastructure
 - Domain層で定義したinterfaceの、DB個別の振る舞い定義(クリーンアーキテクチャの場合はInterface Adapters層)
