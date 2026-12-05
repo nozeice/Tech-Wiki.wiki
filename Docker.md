@@ -1,0 +1,3 @@
+# Docker DesktopとDocker Engineの違い
+Docker Desktopの中にはDocker Engineが含まれる。そのためインストールするのはどちらかだけで良い。CLIで操作するのであればDocker Desktopは必須ではない。
+Docker Desktopを商用利用する場合、従業員250人以上または年間売上高1000万ドル以上の企業であれば、有料プランの契約が必要。
